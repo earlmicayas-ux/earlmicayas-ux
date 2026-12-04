@@ -1,7 +1,5 @@
 <!-- PROFILE PHOTO -->
-<p align="center">
-  <img src="profile.webp" width="200" alt="Profile Photo">
-</p>
+<img width="1080" height="1080" alt="image" src="https://github.com/user-attachments/assets/4f7c248d-44eb-4c02-bd6c-bdb5de39939d" />
 
 <h1 align="center">Hi, I'm Juan Dela Cruz! 👋</h1>
 
