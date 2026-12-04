@@ -1,19 +1,19 @@
 <!-- PROFILE PHOTO -->
 <img width="1080" height="1080" alt="image" src="https://github.com/user-attachments/assets/4f7c248d-44eb-4c02-bd6c-bdb5de39939d" />
 
-<h1 align="center">Hi, I'm Juan Dela Cruz! 👋</h1>
+<h1 align="center">Hi, I'm Earl Lawrence E. Micayas! 👋</h1>
 
 <!-- ABOUT ME -->
 ## 👨‍💻 About Me
 
-I am Juan Dela Cruz, with a flair for coding and database management skills. I thrive on tackling complex problems and crafting elegant solutions. My journey in tech has started when I took the BS Information Technology program.
+I am Earl Lawrence E. Micayas, with a flair for coding and database management skills. I thrive on tackling complex problems and crafting elegant solutions. My journey in tech has started when I took the BS Information Technology program.
 
 <!-- EDUCATION -->
 ## 🎓 Education
 
 **BS Information Technology**  
 New Era University  
-[2021 – Present](https://college2526.neu.edu.ph/mod/page/view.php?id=165248)
+[2025 – Present](https://college2526.neu.edu.ph/mod/page/view.php?id=165248)
 
 <!-- CERTIFICATIONS -->
 ## 🏆 Certifications
@@ -37,7 +37,7 @@ New Era University
 ## 📫 You May Reach Me At
 
 - 💼 **LinkedIn:** [My LinkedIn Profile](https://www.linkedin.com/in/earl-lawrence-micayas-52a306454/)
-- 📧 **Email:** [juandelacruz@gmail.com](mailto:juandelacruz@gmail.com)
+- 📧 **Email:** [earlmicayas@gmail.com](mailto:earlmicayas@gmail.com)
 
 ---
 
