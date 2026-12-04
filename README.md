@@ -1,16 +1,48 @@
-## Hi there 👋
+<!-- PROFILE PHOTO -->
+<p align="center">
+  <img src="profile.webp" width="200" alt="Profile Photo">
+</p>
 
-<!--
-**earlmicayas-ux/earlmicayas-ux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi, I'm Juan Dela Cruz! 👋</h1>
 
-Here are some ideas to get you started:
+<!-- ABOUT ME -->
+## 👨‍💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am Juan Dela Cruz, with a flair for coding and database management skills. I thrive on tackling complex problems and crafting elegant solutions. My journey in tech has started when I took the BS Information Technology program.
+
+<!-- EDUCATION -->
+## 🎓 Education
+
+**BS Information Technology**  
+New Era University  
+[2021 – Present](https://college2526.neu.edu.ph/mod/page/view.php?id=165248)
+
+<!-- CERTIFICATIONS -->
+## 🏆 Certifications
+
+- [Oracle Cloud Infrastructure 2026 AI Certified Foundations Associate](https://catalog-education.oracle.com/pls/certview/sharebadge?id=17686D3E7118F716ED97448908BD5267445BA27B5965C7567C429E7BED69F347)
+
+- [Oracle Cloud Data Management 2026 Certified Foundations Associate](https://catalog-education.oracle.com/pls/certview/sharebadge?id=B7D9FF8C134C82F0B880B3F79D7DBB22555A80263785F43F654407A8FB321AC9)
+
+- [Oracle Cloud Infrastructure 2026 Certified Foundations Associate](https://catalog-education.oracle.com/pls/certview/sharebadge?id=F33D962CC84948309D8F0C8A1A0D69457A60F272AD04BBAA6F55B651D1CD88BC)
+
+- [SQL and Relational Databases 101](https://courses.cognitiveclass.ai/certificates/751847cd506b459baaf6b13e9f065268)
+
+<!-- SKILL SETS -->
+## 🛠️ Skill Sets
+
+- **Programming:** Java, JavaScript
+- **Databases:** IBM DB2 Cloud
+- **Tools:** Lucidchart, Jaspersoft Studio, Eclipse, HTML
+
+<!-- CONTACT INFORMATION -->
+## 📫 You May Reach Me At
+
+- 💼 **LinkedIn:** [My LinkedIn Profile](https://www.linkedin.com/in/earl-lawrence-micayas-52a306454/)
+- 📧 **Email:** [juandelacruz@gmail.com](mailto:juandelacruz@gmail.com)
+
+---
+
+<p align="center">
+  ⭐ Thank you for visiting my GitHub profile! ⭐
+</p>
